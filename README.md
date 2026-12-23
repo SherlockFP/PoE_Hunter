@@ -1,5 +1,20 @@
 # PoE_Hunter
 
+## v0.6.13
+
+- **Keşif daha akıllı.** AutoAct benzer iki yol arasında gidip gelmez, küçük boşluklar için geri dönmez ve ulaşamadığı hedefi bırakır. Portalla aynı haritaya dönünce gezdiği yerleri hatırlar.
+- Waystone yerleştirme sonsuza kadar takılı kalmaz. Portal açılamazsa veya uygun harita yoksa ne yapman gerektiği durum satırında yazar.
+- Envanter doluyken saldırıya uğrarsan AutoAct durmaz, savaşır.
+- Ölüm ekranındaki tıklama işe yaramazsa en fazla üç kez denenir.
+- Can küresi okunamayacak kadar azaldığında AutoPot iksir basmaya devam eder. Sohbet açık sanıldığı için durduysa bunu gösterir.
+- Yükleme ekranında liderin gittiği sanılmaz. Portal tıklaması sonuç vermezse portal yeniden aranır. Alınamayan eşyalar takibi durdurmaz.
+- Tek bir ekran okuma hatası otomatik toplamayı kapatmaz. Bozuk tarama ayarı açıkça bildirilir.
+- Eksik inen fiyatlar 5 dakika sonra yeniden denenir.
+- Güncelleme kurulamazsa uygulama nedenini gösterir.
+- 0.6.11 veya 0.6.12 kullanıyorsan uygulama içinden güncelle. **0.6.10 veya daha eskisinde** ZIP dosyasını bir kez elle indirip uygulama klasörünün üzerine çıkar. Ayarların ve lisansın korunur.
+
+Otomatik testler tamamlandı. Bu sürümdeki değişiklikler canlı oyunda henüz doğrulanmadı. İlk turda başında dur ve gerekirse F8 ile durdur.
+
 ## v0.6.12
 
 - **Keşif yenilendi.** AutoAct girmediği yerleri takip eder, yaratıkları keserek boss'u arar. Radar boss odasını tanımıyorsa önce haritadaki büyük özel odalara bakar ve bulduğu odayı sonraki sefer için hatırlar.
