@@ -1,5 +1,16 @@
 # PoE_Hunter
 
+## v0.6.16
+
+- **AutoAct yaratıkların nereye koştuğunu hesaba katar.** Kaçış yönünü yalnızca şu anki yerlerine göre değil, birazdan olacakları yere göre seçer.
+- **Üstüne gelen mermiden yana kaçar.** Boss savaşındaki yan adım da mermi hattından çıkar.
+- Etrafın sarılırsa en geniş boşluğa yönelir. Tek zayıf yaratık için yuvarlanmayı harcamaz, yürüyerek uzaklaşır. Kalabalıkta, nadir yaratıkta veya hızlı yaklaşmada yuvarlanır.
+- **Keşif boss ararken girişten uzağa ve açılmamış büyük alanlara öncelik verir.** Boss odasının yeri belliyse ama yol henüz bulunmadıysa o yöne doğru arar.
+- **Hikâye bölgelerinde çıkış aranırken de aynı keşif kullanılır.** Bölgenin tamamına bakar, gezilen yeri hatırlar, şehre dönen kapının çevresini aramaz.
+- 0.6.11 ve sonrasını kullanıyorsan uygulama içinden güncelle. **0.6.10 veya daha eskisinde** ZIP dosyasını bir kez elle indirip uygulama klasörünün üzerine çıkar. Ayarların ve lisansın korunur.
+
+Otomatik testler tamamlandı. Kaçma ve keşif canlı oyunda henüz doğrulanmadı.
+
 ## v0.6.15
 
 - **Radar boss odasını oyunun kendi oda listesinden bulur.** Boss işareti çıkmayan haritalarda (Overlook, Hidden Grotto gibi) artık önce bu listeye bakar. Yöntem POE2Radar projesinden alındı (MIT).
