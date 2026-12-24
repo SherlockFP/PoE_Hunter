@@ -1,5 +1,16 @@
 # PoE_Hunter
 
+## v0.6.14
+
+- **Atlas yeniden çalışır.** 24 Aralık yaması atlas verisinin yerini değiştirdi. Radar yeni yeri bilir ve benzer bir kaymada daha geniş bir alanda arar. MapRadar 1.0.8 değişiklikleri alındı.
+- **Pasif ağaç 1.0.1 verisine güncellendi.** Yeni düğümler, bağlantılar ve adlar eklendi.
+- Radar ganimet fiyatları güncel ligi kullanır. Kayıtlı lig eskiyse yeni lige kendisi geçer.
+- Fethedilen kalelerde kalan görev sayısı yerine Conquered yazar.
+- Radar ayar dosyasındaki bozuk bir satır sonraki ayarları sıfırlamaz.
+- 0.6.11 ve sonrasını kullanıyorsan uygulama içinden güncelle. **0.6.10 veya daha eskisinde** ZIP dosyasını bir kez elle indirip uygulama klasörünün üzerine çıkar. Ayarların ve lisansın korunur.
+
+Otomatik testler tamamlandı. Atlas düzeltmesi bu uygulamayla canlı oyunda henüz doğrulanmadı.
+
 ## v0.6.13
 
 - **Keşif daha akıllı.** AutoAct benzer iki yol arasında gidip gelmez, küçük boşluklar için geri dönmez ve ulaşamadığı hedefi bırakır. Portalla aynı haritaya dönünce gezdiği yerleri hatırlar.
