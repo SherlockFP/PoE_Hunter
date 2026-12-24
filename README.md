@@ -1,5 +1,17 @@
 # PoE_Hunter
 
+## v0.6.15
+
+- **Radar boss odasını oyunun kendi oda listesinden bulur.** Boss işareti çıkmayan haritalarda (Overlook, Hidden Grotto gibi) artık önce bu listeye bakar. Yöntem POE2Radar projesinden alındı (MIT).
+- Boss alanının ortasına yol yoksa rota ulaşılabilen en yakın yere çizilir. Orada geçit açılmadıysa keşif sürer.
+- Haritaya girerken sığınağın zemini bazen yeni harita sanılıyordu, düzeltildi. Su kenarı gibi süs parçaları artık boss odası adayı olmaz.
+- MapRadar 1.0.9 değişiklikleri alındı: çok çıkışlı alanlarda çok daha az bellek kullanır.
+- **AutoAct becerilerine basış ayarları eklendi.** Tek bas, basılı tut veya bas çek (seri) seç, süresini yaz. Bekleme süresi tuş bırakılınca başlar.
+- **Öncelikli beceri** hazır olduğu an ilk basılır, beklemesi dolana kadar diğer beceriler kullanılır.
+- 0.6.11 ve sonrasını kullanıyorsan uygulama içinden güncelle. **0.6.10 veya daha eskisinde** ZIP dosyasını bir kez elle indirip uygulama klasörünün üzerine çıkar. Ayarların ve lisansın korunur.
+
+Otomatik testler tamamlandı. Oda listesi ve yeni basış ayarları canlı oyunda henüz doğrulanmadı.
+
 ## v0.6.14
 
 - **Atlas yeniden çalışır.** 24 Aralık yaması atlas verisinin yerini değiştirdi. Radar yeni yeri bilir ve benzer bir kaymada daha geniş bir alanda arar. MapRadar 1.0.8 değişiklikleri alındı.
